@@ -2,7 +2,7 @@ name: Publicar portal ACORJUVE
 
 on:
   push:
-    branches: ["main", "master"]
+    branches: ["main"]
   workflow_dispatch:
 
 permissions:
@@ -23,8 +23,10 @@ jobs:
     steps:
       - name: Baixar código
         uses: actions/checkout@v4
-      - name: Configurar GitHub Pages
+      - name: Habilitar e configurar GitHub Pages
         uses: actions/configure-pages@v5
+        with:
+          enablement: true
       - name: Preparar arquivos estáticos
         run: |
           test -f index.html
