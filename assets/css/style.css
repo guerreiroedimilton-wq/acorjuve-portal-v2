@@ -28,12 +28,3 @@ body .community.section .community-tags{display:flex;flex-wrap:wrap;gap:9px;marg
 body .community.section .community-tags span{border:1px solid rgba(215,182,107,.55);color:#f0dfb5;padding:7px 11px;font-size:11px;font-weight:700;letter-spacing:.04em}
 @media(max-width:760px){body .community.section{padding:0 0 60px}body .community.section .container.community-panel{width:calc(100% - 32px);grid-template-columns:1fr;gap:24px;padding:30px 22px}body .community.section .community-emblem{min-height:190px}body .community.section .community-emblem img{width:126px!important;height:126px!important;max-width:126px!important;max-height:126px!important}body .community.section .emblem-ring{width:175px;height:175px}body .community.section .community-copy h2{font-size:34px}}
 
-/* Logomarca ACORJUVE em formato circular */
-body .community.section .community-emblem img{
-  border-radius:50%!important;
-  object-fit:contain!important;
-  overflow:hidden;
-  box-shadow:0 8px 24px rgba(0,0,0,.18);
-  outline:5px solid rgba(255,255,255,.96);
-  outline-offset:-5px;
-}
