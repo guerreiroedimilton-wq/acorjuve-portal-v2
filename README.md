@@ -1,29 +1,33 @@
 # ACORJUVE — Portal institucional
 
-Primeira base estática do portal da Associação Comunitária de Juruti Velho.
+Portal institucional estático da **Associação das Comunidades da Região de Juruti-Velho**.
 
-## Estrutura
+## Páginas
 
-- `index.html`: página institucional inicial.
-- `assets/css/style.css`: estilos responsivos.
-- `assets/js/main.js`: navegação móvel e ano automático.
-- `assets/img/favicon.svg`: ícone provisório.
+- `index.html`: página inicial.
+- `sobre.html`: apresentação institucional.
+- `noticias.html`: notícias e comunicados oficiais.
+- `eventos.html`: agenda de eventos e atividades.
+- `galeria.html`: registros fotográficos.
+- `contato.html`: canais oficiais de contato.
 
-## Desenvolvimento
+## Recursos
 
-Esta primeira etapa não usa framework, dependências npm, banco de dados ou servidor. Isso reduz pontos de falha e permite validar a publicação estática antes de acrescentar funcionalidades dinâmicas.
+- `assets/css/style.css`: estilos e layout responsivo.
+- `assets/js/main.js`: menu móvel e atualização automática do ano no rodapé.
+- `assets/img/acorjuve-logo.png`: logomarca utilizada no portal.
+- `.github/workflows/pages.yml`: publicação automática pelo GitHub Pages.
 
-## Publicação no GitHub Pages
+## Desenvolvimento e publicação
 
-O fluxo em `.github/workflows/pages.yml` publica a raiz do repositório. Os caminhos de CSS, JavaScript e favicon são relativos (`./assets/...`) para funcionar no endereço de projeto `/acorjuve-portal-v2/`.
+O portal nesta etapa é composto por HTML, CSS e JavaScript estáticos. Não utiliza framework, dependências npm, banco de dados ou servidor. O GitHub Actions prepara os seis arquivos HTML e a pasta `assets`, e publica o resultado no GitHub Pages.
 
-## Importante
+## Limitações atuais
 
-O conteúdo institucional atual é provisório e deve ser revisado pela ACORJUVE antes da divulgação oficial. Não há painel administrativo, comentários ou upload de imagens nesta etapa. Esses recursos exigem backend, autenticação e armazenamento apropriados; não devem ser simulados no navegador.
+Esta versão **não possui painel administrativo, autenticação de usuários, banco de dados, comentários, formulário funcional de contato ou upload dinâmico de imagens**. O GitHub Pages serve arquivos estáticos e não substitui um backend. Essas funcionalidades exigem um serviço de backend, autenticação e armazenamento seguro.
 
-## Próximas etapas
+Não se deve implementar uma senha administrativa apenas em JavaScript ou armazenar credenciais no código público do repositório.
 
-1. Validar o build e a publicação.
-2. Substituir o símbolo provisório pela identidade visual oficial aprovada.
-3. Inserir conteúdo e contatos confirmados pela associação.
-4. Projetar backend e armazenamento com possibilidade de migração de hospedagem.
+## Conteúdo institucional
+
+A história, os objetivos, a estrutura, os representantes, as atividades, as notícias, os eventos, as fotografias e os contatos oficiais devem ser inseridos somente após confirmação e autorização da ACORJUVE. O conteúdo provisório não deve ser tratado como informação institucional validada.
