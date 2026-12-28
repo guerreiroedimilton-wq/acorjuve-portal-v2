@@ -33,7 +33,7 @@ jobs:
           test -f assets/css/style.css
           test -f assets/js/main.js
           mkdir -p _site
-          cp index.html sobre.html noticias.html eventos.html galeria.html _site/
+          cp index.html sobre.html noticias.html eventos.html galeria.html contato.html _site/
           cp -R assets _site/
           touch _site/.nojekyll
       - name: Enviar artefato
